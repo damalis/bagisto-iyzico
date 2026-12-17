@@ -64,4 +64,4 @@ Go to **Admin >> Configuration >> Sales >> Payment Methods -> Iyzico**
 
 add |```SESSION_SAME_SITE=null```| in the .env file and run ```php artisan config:cache```.
 
-tested with Bagisto Version 2.3.7 product
+tested with Bagisto Version 2.5.2 product
