@@ -56,7 +56,7 @@ class IyzicoServiceProvider extends ServiceProvider
     {   
         //this will merge payment method
         $this->mergeConfigFrom(
-            dirname(__DIR__) . '/Config/paymentmethods.php', 'payment_methods'
+            dirname(__DIR__) . '/Config/payment-methods.php', 'payment_methods'
         );
 
         // add menu inside configuration  
