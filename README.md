@@ -48,7 +48,7 @@ php artisan vendor:publish --tag=iyzico --force
 ```
 
 ```
-php artisan optimize
+php artisan optimize:clear
 ```
 
 ### Usage
