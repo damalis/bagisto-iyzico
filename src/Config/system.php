@@ -22,6 +22,14 @@ return [
                 'channel_based' => false,
                 'locale_based' => true
             ], [
+                'name' => 'image',
+                'title' => 'Logo',
+                'type' => 'image',
+                'depends' => 'active:1',
+                'validation' => 'mimes:bmp,jpeg,jpg,png,webp',
+                'channel_based' => true,
+                'locale_based' => false,
+            ], [
                 'name' => 'public_key',
                 'title' => 'iyzico::app.admin.system.public-key',
                 'type' => 'text',
