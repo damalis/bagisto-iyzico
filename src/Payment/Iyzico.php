@@ -2,6 +2,7 @@
 
 namespace Damalis\Iyzico\Payment;
 
+use Illuminate\Support\Facades\Storage;
 use Webkul\Payment\Payment\Payment;
 
 class Iyzico extends Payment
