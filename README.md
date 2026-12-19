@@ -44,7 +44,7 @@ composer dump-autoload
 - iyzico logo file will be copied to the specified location
 
 ```
-php artisan vendor:publish --tag=iyzico --force
+php artisan vendor:publish --tag=public --force
 ```
 
 ```

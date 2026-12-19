@@ -22,4 +22,16 @@ class Iyzico extends Payment
     {
         return route('iyzico.payment.checkout');        
     }
+
+	/**
+     * Get the payment method image shown at checkout.
+     *
+     * @return string
+     */
+    public function getImage()
+    {
+        $url = $this->getConfigData('image');
+
+        return $url ? Storage::url($url) : asset('vendor/iyzico/images/iyzico.png');
+    }
 }

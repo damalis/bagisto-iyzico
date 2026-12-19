@@ -27,11 +27,11 @@ class IyzicoServiceProvider extends ServiceProvider
         $this->loadTranslationsFrom(__DIR__ . '/../Resources/lang', 'iyzico');
 
         $this->loadViewsFrom(__DIR__ . '/../Resources/views', 'iyzico');
-		
+
         $this->publishes([
-            __DIR__ . '/../Resources/assets' => public_path('/vendor/damalis/iyzico/assets'),
-        ], 'iyzico');
-		
+            __DIR__ . '/../Resources/assets/images' => public_path('vendor/iyzico/images'),
+        ], 'public');
+	
 		Event::listen('sales.refund.save.after', 'Damalis\Iyzico\Listeners\IyzicoRefund@afterCreated');
 		Event::listen('sales.order.cancel.after', 'Damalis\Iyzico\Listeners\IyzicoCancel@afterCanceled');
 
